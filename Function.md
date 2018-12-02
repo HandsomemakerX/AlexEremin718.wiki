@@ -1,7 +1,7 @@
 Функция SquareCircle вычисляет площадь квадрата. На вход принимается длина стороны квадрата и с помощью позведения этого числа во вторую степень в результате получается площадь нужной фигуры.
 
-`float SquareQuad(float r, float squad)`
-`{`
-	`squad = pow(2 * r, 2);`
-	`return squad;`
-`}`
+`float SquareQuad(float r, float squad)
+{
+	squad = pow(2 * r, 2);
+	return squad;
+}`
